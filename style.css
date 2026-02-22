@@ -1,0 +1,94 @@
+/* Estilos Customizados e Correções Visuais */
+.custom-scrollbar::-webkit-scrollbar { width: 4px; }
+.custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+.custom-scrollbar::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 99px; }
+.dark .custom-scrollbar::-webkit-scrollbar-thumb { background: #333; }
+
+/* Botões de Intensidade */
+.int-btn {
+    padding: 6px 14px;
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-radius: 8px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 1px solid #e2e8f0;
+    background-color: #ffffff;
+    color: #64748b;
+    cursor: pointer;
+}
+
+.int-btn:hover {
+    border-color: #007180;
+    color: #007180;
+    background-color: #f0f9fa;
+}
+
+.active-int {
+    background-color: #007180 !important;
+    color: #ffffff !important;
+    border-color: #007180 !important;
+    box-shadow: 0 4px 12px rgba(0, 113, 128, 0.25);
+}
+
+/* Modo Dark - Botões */
+.dark .int-btn {
+    background-color: #121212;
+    border-color: #1F1F1F;
+    color: #A1A1AA;
+}
+
+.dark .int-btn:hover {
+    border-color: #00F5FF;
+    color: #00F5FF;
+    background-color: rgba(0, 245, 255, 0.05);
+}
+
+.dark .active-int {
+    background-color: #00F5FF !important;
+    color: #000000 !important;
+    border-color: #00F5FF !important;
+    box-shadow: 0 0 15px rgba(0, 245, 255, 0.3);
+}
+
+/* Elementos de Treino */
+.word { margin: 0 3px; display: inline-block; transition: all 0.2s; }
+.connector { opacity: 0.5; }
+
+.hidden-word {
+    background-color: #e2e8f0;
+    border-bottom: 2px solid #94a3b8;
+    color: transparent;
+    border-radius: 2px;
+    min-width: 45px;
+}
+.dark .hidden-word { background-color: #1F1F1F; border-bottom: 2px solid #333; }
+
+.final-hidden {
+    border-bottom: 3px solid #007180;
+    min-width: 35px;
+    height: 1.2em;
+}
+.dark .final-hidden { border-bottom: 3px solid #00F5FF; }
+
+.target-blank {
+    border-bottom-width: 3px !important;
+    border-bottom-color: #007180 !important;
+    background-color: rgba(0, 113, 128, 0.1) !important;
+    transform: translateY(-2px);
+}
+
+.dark .target-blank {
+    border-bottom-color: #00F5FF !important;
+    background-color: rgba(0, 245, 255, 0.1) !important;
+}
+
+.is-correct { color: #10b981; font-weight: 700; }
+.dark .is-correct { color: #00F5FF; }
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-in { animation: fadeIn 0.4s ease-out forwards; }
